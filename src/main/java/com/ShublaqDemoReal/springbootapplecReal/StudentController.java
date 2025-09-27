@@ -5,12 +5,14 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 import java.util.Optional;
-
+// عشان نعض البيانات في البراوزر  by use Controller
 @RestController
+// post or get
 @RequestMapping("/api/students")
 @CrossOrigin(origins = "*")
 public class StudentController {
-    
+    //    من خلاله بنخزن في الليست
+
     @Autowired
     private StudentService studentService;
     
